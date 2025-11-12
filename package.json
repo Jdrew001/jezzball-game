@@ -1,0 +1,18 @@
+{
+  "name": "jezzball-game",
+  "version": "1.0.0",
+  "description": "A TypeScript implementation of the classic JezzBall game",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit"
+  },
+  "author": "Jdrew001",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8"
+  }
+}
